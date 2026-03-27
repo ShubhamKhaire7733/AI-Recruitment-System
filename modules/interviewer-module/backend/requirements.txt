@@ -1,0 +1,9 @@
+PyPDF2
+twilio
+python-dotenv
+bcrypt
+PyJWT
+SpeechRecognition
+pydub
+reportlab
+google-api-python-client
